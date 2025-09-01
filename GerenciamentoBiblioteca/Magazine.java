@@ -19,6 +19,11 @@ public class Magazine extends LibraryItem {
     }
 
     @Override
+    public String performAction() {
+        return flipPages(); 
+    }
+
+    @Override
     public void borrow() {
         System.out.println("Revista emprestada com sucesso!\n" + exibirInformacoes());
     }

@@ -19,6 +19,11 @@ public class Book extends LibraryItem{
     }
 
     @Override
+    public String performAction() {
+        return readSample(); 
+    }
+
+    @Override
     public void borrow() {
         System.out.println("Livro emprestado com sucesso!\n" + exibirInformacoes());
     }

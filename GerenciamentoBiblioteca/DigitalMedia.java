@@ -20,6 +20,11 @@ public class DigitalMedia extends LibraryItem{
     }
 
     @Override
+    public String performAction() {
+        return play(); 
+    }
+
+    @Override
     public void borrow() {
         System.out.println("Mídia digital emprestada com sucesso!\n" + exibirInformacoes());
     }

@@ -4,6 +4,8 @@ public abstract class LibraryItem implements Borrowable{
     protected String author;
     protected int publicationYear;
 
+    public abstract String performAction();
+
     public LibraryItem(String title, String author, int publicationYear) {
         this.title = title;
         this.author = author;
